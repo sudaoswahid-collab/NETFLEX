@@ -1,0 +1,192 @@
+:root {
+    --text-color: #fff;
+    ---body-colo: #000;
+    --btn-color-text: rgb(255, 255, 255);
+    --btn-bt-color: rgb(229, 9, 20);
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+}
+
+
+body {
+    color: var(--text-color);
+    background-color: var(---body-colo);
+
+}
+
+h1,
+h2 {
+    line-height: 1.2;
+    color: var(--text-color);
+    margin: 10px 0;
+}
+
+p {
+    margin: 0;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+img {
+    width: 10%;
+}
+
+.header {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(/images/header-image.png);
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.contaianer {
+    max-width: 1400px;
+    padding: 0 40px;
+    overflow: auto;
+    margin: 0 auto;
+
+}
+
+
+
+.header .flex {
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.btn {
+    border: none;
+    outline: none;
+    display: inline-block;
+    color: var(--btn-color-text);
+    border-radius: 5px;
+    background-color: var(--btn-bt-color);
+    margin: 10px;
+    font-weight: 600;
+    font-size: 1.2rem;
+    padding: 10px 34px;
+    position: relative;
+    overflow: hidden;
+    /* keep ::after inside */
+    cursor: pointer;
+}
+
+.btn::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 100%;
+    color: var(--text-color);
+
+    /* full height */
+    background-color: orangered;
+    transition: width 0.3s ease-in-out;
+    z-index: 1;
+    z-index: -1;
+    /* make it visible */
+}
+
+.btn:hover::after {
+    width: 100%;
+}
+
+/* Keep text on top of ::after */
+.btn {
+    position: relative;
+    z-index: 2;
+}
+
+.show-case {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.show-case h1 {
+    max-width: 500px;
+    line-height: 1;
+    font-size: 3rem;
+    text-align: center;
+    margin: 0 auto;
+
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 2.3rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.input {
+    display: flex;
+    align-self: center;
+    justify-content: center;
+    margin-top: 40px;
+
+    width: 100%;
+}
+
+.input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* space between input and button */
+}
+
+.input input {
+    border: none;
+    width: 70%;
+    outline: none;
+    border-radius: 5px;
+    padding: 10px 25px;
+    font-size: 1.2rem;
+    height: 54px;
+}
+
+.input .btn-input {
+    height: 54px;
+}
+
+.input .btn-input {
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background-color: var(--btn-bt-color);
+    color: var(--btn-color-text);
+    font-weight: 600;
+    font-size: 1.2rem;
+    padding: 10px 34px;
+    cursor: pointer;
+}
